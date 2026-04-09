@@ -1,0 +1,7 @@
+vivado
+*.jou
+*.log
+.Xil
+NA
+.vscode
+__pycache__
